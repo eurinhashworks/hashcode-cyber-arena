@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { Terminal, Shield, Zap, Users, ArrowRight, ShieldCheck } from 'lucide-react';
+import { Terminal, Shield, Zap, Users, ArrowRight, ShieldCheck, Target } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 export function HomePage() {
   return (
