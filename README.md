@@ -1,6 +1,6 @@
 # Hashcode Cyber Arena
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/eurinhashworks/hashcode-cyber-arena)
 
 A production-ready full-stack chat application built on Cloudflare Workers. This project demonstrates a scalable, real-time chat system using Durable Objects for entity storage (users, chat boards, messages), paired with a modern React frontend featuring shadcn/ui components.
 
@@ -88,7 +88,7 @@ This uploads the built assets (`dist/`) and worker (`worker/`), configures SPA r
 
 **Environment Variables**: Set via Wrangler dashboard or `wrangler.toml`.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/eurinhashworks/hashcode-cyber-arena)
 
 ## Architecture Overview
 
